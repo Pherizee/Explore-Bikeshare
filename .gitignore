@@ -1,2 +1,4 @@
 .github/**
 *.csv
+config.bat
+node_modules
